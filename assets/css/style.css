@@ -373,6 +373,9 @@ body::before {
 
 
 @media (max-width: 600px) {
+  html,
+  body { overflow-x: hidden; overflow-x: clip; }
+
   .topo { position: static; gap: 12px 20px; padding-block: 14px; }
   .colunas { display: none; }
 
@@ -409,7 +412,10 @@ body::before {
   [data-estilo="cartoes"] .item { padding: 6px; }
   [data-estilo="cartoes"] .item figcaption { padding: 8px 2px 2px; font-size: 14px; }
 
-  [data-estilo="polaroid"] .galeria { gap: 18px 14px; padding: 0 14px; }
+  [data-estilo="polaroid"] .galeria { gap: 18px 14px; padding: 0 18px; }
+  [data-estilo="polaroid"] .item.visivel:nth-child(odd)  { transform: rotate(-1.5deg); }
+  [data-estilo="polaroid"] .item.visivel:nth-child(even) { transform: rotate(1.2deg); }
+  [data-estilo="polaroid"] .item.visivel:hover { transform: none; }
   [data-estilo="polaroid"] .item { padding: 7px 7px 0; }
   [data-estilo="polaroid"] .item figcaption { padding: 8px 2px 10px; font-size: 12px; }
 
