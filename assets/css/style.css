@@ -373,11 +373,30 @@ body::before {
 
 
 @media (max-width: 600px) {
+  .topo { gap: 10px 20px; padding-block: 14px; }
+  .colunas { display: none; }
+
   .galeria {
-    grid-template-columns: repeat(min(var(--colunas), 3), 1fr);
-    gap: 6px;
-    margin-top: 20px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin: 16px auto 48px;
+    padding: 0 10px;
   }
+
+  [data-estilo="classico"] .galeria { gap: 4px; }
+
+  [data-estilo="cartoes"] .galeria { gap: 10px; }
+  [data-estilo="cartoes"] .item { padding: 6px; }
+  [data-estilo="cartoes"] .item figcaption { padding: 8px 2px 2px; font-size: 14px; }
+
+  [data-estilo="polaroid"] .galeria { gap: 18px 14px; padding: 0 14px; }
+  [data-estilo="polaroid"] .item { padding: 7px 7px 0; }
+  [data-estilo="polaroid"] .item figcaption { padding: 8px 2px 10px; font-size: 12px; }
+
+  [data-estilo="filme"] .item { padding: 16px 4px; background-size: 12px 16px; }
+
+  [data-estilo="redondo"] .galeria { gap: 16px 12px; }
+  [data-estilo="redondo"] .item figcaption { font-size: 14px; }
 
   .seta { position: absolute; bottom: 12px; font-size: 48px; }
   .ant { left: 24px; }
