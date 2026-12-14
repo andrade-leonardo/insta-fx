@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfólio</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300&family=Inter:wght@300;600&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="data/fotos.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-estilo="classico">
+  <div class="grao" aria-hidden="true"></div>
+
+  <header class="topo">
+    <div class="titulo">
+      <h1>Portfólio</h1>
+      <span class="contador"><span class="rec"></span><span id="totalFotos">0</span> quadros</span>
+    </div>
+
+    <nav class="estilos" aria-label="Estilo da galeria">
+      <button data-estilo="classico">Clássico</button>
+      <button data-estilo="colado">Colado</button>
+      <button data-estilo="cartoes">Cartões</button>
+      <button data-estilo="polaroid">Polaroid</button>
+      <button data-estilo="filme">Filme</button>
+      <button data-estilo="redondo">Círculos</button>
+    </nav>
+
+    <label class="colunas">
+      <span>Colunas</span>
+      <input type="range" id="colunas">
+      <output id="colunasValor"></output>
+    </label>
+  </header>
+
+  <main class="galeria" id="grade"></main>
+  <p class="vazio" id="vazio" hidden>Nenhuma foto encontrada.</p>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="fechar" aria-label="Fechar">×</button>
+
+    <div class="zoom" role="group" aria-label="Zoom">
+      <button data-zoom="-" aria-label="Diminuir zoom">−</button>
+      <span class="zoom-valor">100%</span>
+      <button data-zoom="+" aria-label="Aumentar zoom">+</button>
+      <button data-zoom="0" class="zoom-reset" aria-label="Tamanho original">Ajustar</button>
+    </div>
+
+    <button class="seta ant" aria-label="Anterior">‹</button>
+    <figure>
+      <div class="carta">
+        <img alt="">
+        <div class="luz" aria-hidden="true"></div>
+      </div>
+      <figcaption>
+        <span class="lb-num"></span>
+        <span class="lb-legenda"></span>
+      </figcaption>
+    </figure>
+    <button class="seta prox" aria-label="Próxima">›</button>
+  </div>
+</body>
+</html>
