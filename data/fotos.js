@@ -15,17 +15,7 @@ window.FOTOS = [
     "link": ""
   },
   {
-    "src": "fotos/18012379841497064.webp",
-    "legenda": "",
-    "link": ""
-  },
-  {
     "src": "fotos/17993657843308351.webp",
-    "legenda": "",
-    "link": ""
-  },
-  {
-    "src": "fotos/17989657046423301.webp",
     "legenda": "",
     "link": ""
   },
